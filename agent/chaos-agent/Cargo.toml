@@ -1,0 +1,22 @@
+[package]
+name = "chaos-agent"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+chaos-agent-common = { path = "../chaos-agent-common", features = ["user"] }
+
+anyhow = { workspace = true, default-features = true }
+aya = { workspace = true }
+aya-log = { workspace = true }
+clap = { workspace = true, features = ["derive", "help", "usage"] }
+env_logger = { workspace = true }
+log = { workspace = true }
+tokio = { workspace = true, features = ["macros", "net", "rt", "rt-multi-thread", "signal"] }
+
+[build-dependencies]
+anyhow = { workspace = true }
+aya-build = { workspace = true }
+cargo_metadata = { workspace = true }
+# Only here so cargo reruns build.rs when the eBPF code changes.
+chaos-agent-ebpf = { path = "../chaos-agent-ebpf" }

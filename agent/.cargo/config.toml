@@ -1,0 +1,3 @@
+# Loading eBPF programs needs root, so `cargo run` starts the binary with sudo.
+[target."cfg(all())"]
+runner = "sudo -E"

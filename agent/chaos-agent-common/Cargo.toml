@@ -1,0 +1,11 @@
+[package]
+name = "chaos-agent-common"
+version = "0.1.0"
+edition.workspace = true
+
+[features]
+default = []
+user = ["aya"]
+
+[dependencies]
+aya = { workspace = true, optional = true }

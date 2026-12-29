@@ -1,0 +1,2 @@
+# Scripts must keep LF endings or bash in WSL refuses to run them.
+*.sh text eol=lf
