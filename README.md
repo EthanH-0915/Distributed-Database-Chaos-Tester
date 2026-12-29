@@ -10,14 +10,14 @@ not drop anything yet.
 
 ## Layout
 
-| Path | What it is | Milestone |
+| Path | What it is |
 | --- | --- | --- |
-| `agent/chaos-agent-ebpf` | eBPF program that runs in the kernel for each packet | 1 |
-| `agent/chaos-agent` | Rust program that loads the eBPF program and attaches it | 1 |
-| `agent/chaos-agent-common` | Types shared by the two, such as map keys | 1 |
-| `controller/` | Go program that turns faults into drop rules (placeholder) | 2 |
-| `checker/` | Go linearizability checker (placeholder) | 4 |
-| `scripts/` | Tool setup and the local test network | |
+| `agent/chaos-agent-ebpf` | eBPF program that runs in the kernel for each packet |
+| `agent/chaos-agent` | Rust program that loads the eBPF program and attaches it |
+| `agent/chaos-agent-common` | Types shared by the two, such as map keys |
+| `controller/` | Go program that turns faults into drop rules (placeholder) |
+| `checker/` | Go linearizability checker (placeholder) |
+| `scripts/` | Tool setup and the local test network |
 
 ## Setup
 
