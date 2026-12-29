@@ -11,7 +11,7 @@ not drop anything yet.
 ## Layout
 
 | Path | What it is |
-| --- | --- | --- |
+| --- | --- |
 | `agent/chaos-agent-ebpf` | eBPF program that runs in the kernel for each packet |
 | `agent/chaos-agent` | Rust program that loads the eBPF program and attaches it |
 | `agent/chaos-agent-common` | Types shared by the two, such as map keys |
